@@ -74,7 +74,7 @@ body * {
 .checkbox:checked::after {
   background:
     url(../images/check-icon.svg) no-repeat center,
-    #9c32ff;
+    #326fff;
 }
 
 .checkbox:disabled::after {
